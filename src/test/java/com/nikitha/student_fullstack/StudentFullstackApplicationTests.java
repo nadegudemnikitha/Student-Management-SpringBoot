@@ -1,0 +1,13 @@
+package com.nikitha.student_fullstack;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class StudentFullstackApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
